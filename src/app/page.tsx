@@ -1,5 +1,9 @@
-import { Button } from "@/components/ui/button";
+import LoginPage from "./login/page";
 
 export default function Home() {
-	return <Button>Click Me</Button>;
+	return (
+		<>
+			<LoginPage/>
+		</>
+	);
 }
